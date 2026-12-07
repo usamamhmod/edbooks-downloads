@@ -1,0 +1,29 @@
+{
+    "ok": true,
+    "ai_indexes": [
+        {
+            "file_key": "titles_ai_ids",
+            "title": "AI عناوین IDs فائل",
+            "filename": "titles_ai_ids.bin",
+            "download_url": "https://cdn.example.com/indexes/titles_ai_ids.bin",
+            "size_bytes": 0,
+            "version": "1.0"
+        },
+        {
+            "file_key": "titles_ai_vecs_i8",
+            "title": "AI عناوین Vectors فائل (Int8)",
+            "filename": "titles_ai_vecs_i8.bin",
+            "download_url": "https://cdn.example.com/indexes/titles_ai_vecs_i8.bin",
+            "size_bytes": 0,
+            "version": "1.0"
+        },
+        {
+            "file_key": "master_titles",
+            "title": "ماسٹر عنوانات ڈیٹابیس (اختیاری)",
+            "filename": "master-titles.sqlite",
+            "download_url": "https://cdn.example.com/indexes/master-titles.sqlite",
+            "size_bytes": 0,
+            "version": "1.0"
+        }
+    ]
+}
