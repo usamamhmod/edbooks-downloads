@@ -2,26 +2,18 @@
     "ok": true,
     "ai_indexes": [
         {
-            "file_key": "titles_ai_ids",
-            "title": "AI عناوین IDs فائل",
-            "filename": "titles_ai_ids.bin",
-            "download_url": "https://cdn.example.com/indexes/titles_ai_ids.bin",
+            "file_key": "ai_engine",
+            "title": "اے آئی انجن",
+            "filename": "ai-engine.zip",
+            "download_url": "https://cdn.example.com/ai-engine.zip",
             "size_bytes": 0,
             "version": "1.0"
         },
         {
-            "file_key": "titles_ai_vecs_i8",
-            "title": "AI عناوین Vectors فائل (Int8)",
-            "filename": "titles_ai_vecs_i8.bin",
-            "download_url": "https://cdn.example.com/indexes/titles_ai_vecs_i8.bin",
-            "size_bytes": 0,
-            "version": "1.0"
-        },
-        {
-            "file_key": "master_titles",
-            "title": "ماسٹر عنوانات ڈیٹابیس (اختیاری)",
-            "filename": "master-titles.sqlite",
-            "download_url": "https://cdn.example.com/indexes/master-titles.sqlite",
+            "file_key": "ai_index",
+            "title": "اے آئی انڈیکس",
+            "filename": "ai-index.zip",
+            "download_url": "https://cdn.example.com/ai-index.zip",
             "size_bytes": 0,
             "version": "1.0"
         }
