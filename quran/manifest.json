@@ -2,6 +2,16 @@
   "version": 1,
   "items": [
     {
+      "id": "quran-core",
+      "kind": "core",
+      "name": "قرآن کریم (بنیادی ڈیٹا بیس)",
+      "starter": true,
+      "target": "quran.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran.db",
+      "size": 9699328,
+      "sha256": "2afc6959660ae0d27ea16e632b8f53fcdf7840a457c539c949f87a63d0c59c10"
+    },
+    {
       "id": "qudratullah-indopak-15-lines",
       "kind": "layout",
       "name": "قدرت اللہ · ۱۵ سطور",
