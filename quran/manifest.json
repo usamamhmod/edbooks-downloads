@@ -8,8 +8,8 @@
       "starter": true,
       "target": "quran.db",
       "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran.db",
-      "size": 20627456,
-      "sha256": "c7af0d7f717015d16d7e6bdbd8616a81bc47298024ec495f04665744ba7dd2d9"
+      "size": 9699328,
+      "sha256": "2afc6959660ae0d27ea16e632b8f53fcdf7840a457c539c949f87a63d0c59c10"
     },
     {
       "id": "qudratullah-indopak-15-lines",
