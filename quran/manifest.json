@@ -7,7 +7,7 @@
       "name": "قدرت اللہ · ۱۵ سطور",
       "starter": true,
       "target": "layouts/qudratullah-indopak-15-lines.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/layouts/qudratullah-indopak-15-lines.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/layouts/qudratullah-indopak-15-lines.db",
       "size": 241664,
       "sha256": "3b11a70d542541cfd6987e7b45117f7559d8cc67a834e12cc628ce634f6a1921"
     },
@@ -17,7 +17,7 @@
       "name": "قدرت اللہ · ۱۳ سطور",
       "starter": false,
       "target": "layouts/indopak-13-lines-layout-qudratullah.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/layouts/indopak-13-lines-layout-qudratullah.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/layouts/indopak-13-lines-layout-qudratullah.db",
       "size": 290816,
       "sha256": "eb3f8c0e6bdce30c8fa53519b47df25c9e8b5f22a0d6474a9a14a9d46b23cd5d"
     },
@@ -27,7 +27,7 @@
       "name": "تاج · ۱۶ سطور",
       "starter": false,
       "target": "layouts/taj-indopak-16-lines.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/layouts/taj-indopak-16-lines.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/layouts/taj-indopak-16-lines.db",
       "size": 233472,
       "sha256": "ae90ff6f06380dc68952f2dda906fc3dc1aaf68cad28c365e8c52f06751ad5d6"
     },
@@ -38,7 +38,7 @@
       "name": "از تفسیر عثمانی",
       "author": "حضرت مولانا شبیر احمد عثمانی صاحب",
       "target": "tarjuma_1.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_1.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_1.db",
       "size": 1597440,
       "sha256": "a9696938fa0a502e413a2f5148bd3717ba077f71fcbb538556025d43fd9cdbf2"
     },
@@ -49,7 +49,7 @@
       "name": "جالندہری",
       "author": "",
       "target": "tarjuma_2.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_2.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_2.db",
       "size": 1724416,
       "sha256": "e3f6d8bde30b7d87d67491cf90665877b27d8401066883712eaa79c9ae3362d8"
     },
@@ -60,7 +60,7 @@
       "name": " شاہ عبد القادر",
       "author": "",
       "target": "tarjuma_3.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_3.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_3.db",
       "size": 1482752,
       "sha256": "6c9ae3708740c95cb82ee3d654ed26a678a7e32baf4f63b76ead45c238caa0bf"
     },
@@ -71,7 +71,7 @@
       "name": "احمد علی لاہوری",
       "author": "",
       "target": "tarjuma_4.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_4.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_4.db",
       "size": 1585152,
       "sha256": "6ec2ff60fc3754d2d51d1dccd2262063afd3074674230a90d1b2f7b38372fdd3"
     },
@@ -82,7 +82,7 @@
       "name": "از معارف القرآن",
       "author": "",
       "target": "tarjuma_5.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_5.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_5.db",
       "size": 1605632,
       "sha256": "f79bfedc8a0ad92a875d377143895b7506deeeb1d229bc9f9ff906289b9536cd"
     },
@@ -93,7 +93,7 @@
       "name": "از بیان القرآن",
       "author": "حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب",
       "target": "tarjuma_6.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_6.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_6.db",
       "size": 2060288,
       "sha256": "41c973b34563a4d4882ef19e2ca56156dec5910a6f429e3514ad5e298fc591cb"
     },
@@ -104,7 +104,7 @@
       "name": "از تفسیر ماجدی",
       "author": "مولانا عبد الماجد دریا آبادی صاحب",
       "target": "tarjuma_7.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_7.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_7.db",
       "size": 1863680,
       "sha256": "e5d66ef0f8304aba80cec61c893a9182e00a1cd9574e3645432a2d63222766e7"
     },
@@ -115,7 +115,7 @@
       "name": "از تفسير آسان قرآن",
       "author": "حضرت مولانا مفتی محمد تقی عثمانی صاحب",
       "target": "tarjuma_12.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_12.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_12.db",
       "size": 2138112,
       "sha256": "69fc99c3fc621d4a452b12f95161ba0ed896e9b991ea52f0c4d96f42223fffde"
     },
@@ -126,7 +126,7 @@
       "name": "از تفسیر ذخیرۃ الجنان",
       "author": "حضرت مولانا سرفراز خان صفدر صاحب",
       "target": "tarjuma_13.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_13.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_13.db",
       "size": 1732608,
       "sha256": "369a070f20dcdbb7c7fb87892d038ffc76acb527e0eb08df2cb34728a9706273"
     },
@@ -137,7 +137,7 @@
       "name": "از تفسير انوار البيان",
       "author": "مولانا عاشق الہی بلند شہری",
       "target": "tarjuma_15.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_15.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_15.db",
       "size": 1662976,
       "sha256": "24269a406e01e6268afc5e0e915dcd61d476b2af97e36bbba53ca6ea9c8dfc3c"
     },
@@ -148,7 +148,7 @@
       "name": "از تفسیر حقانی",
       "author": "مولانا عبد الحق حقانی محدث دہلوی",
       "target": "tarjuma_16.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_16.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_16.db",
       "size": 1626112,
       "sha256": "eaa819cb2980061a229e118a732f9ea84355b2b9f702120bc9f2a7bcea836116"
     },
@@ -159,7 +159,7 @@
       "name": "از تفسير اسرار التنزيل",
       "author": "حضرت مولانا محمد اکرم اعوان صاحب",
       "target": "tarjuma_24.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_24.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_24.db",
       "size": 1708032,
       "sha256": "feef1bf71982c764653bb0b5e558d6938b23a25a475eab1529dee96052a6910b"
     },
@@ -170,7 +170,7 @@
       "name": "از تفسیر معالم العرفان",
       "author": "حضرت مولانا صوفی عبد الحمید سواتی صاحب",
       "target": "tarjuma_25.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_25.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_25.db",
       "size": 1740800,
       "sha256": "b98b64176c7eff6af57c32f30346f31306e3d981aecc2fdbd5db175730fe6c6b"
     },
@@ -181,7 +181,7 @@
       "name": "از تفسیر فوائد القرآن",
       "author": "حضرت مولانا عبد القیوم مہاجر مدنی صاحب",
       "target": "tarjuma_30.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_30.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_30.db",
       "size": 1556480,
       "sha256": "4a7946668258bedd185c93f7a97acff99dc8f1256642f8e4634d23e1f9c7b18b"
     },
@@ -192,7 +192,7 @@
       "name": "از آسان تفسیر قرآن",
       "author": "حضرت مولانا خالد سیف اللہ رحمانی",
       "target": "tarjuma_33.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_33.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_33.db",
       "size": 1781760,
       "sha256": "ef96b123b440117ecaa101faf2f63a1fcb51bad82c1216c51cf87e64f50da526"
     },
@@ -203,7 +203,7 @@
       "name": "از کشف الرحمن",
       "author": "مولانا سعید احمد دہلوی",
       "target": "tarjuma_34.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tarjuma/tarjuma_34.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tarjuma/tarjuma_34.db",
       "size": 1970176,
       "sha256": "42f067ea0f730ec62dc51acf91a1d004e4d6667427fc1939324b75d5ba590991"
     },
@@ -214,7 +214,7 @@
       "name": "تفسیر مظہری مترجم",
       "author": "حضرت مولانا قاضی ثناء اللہ پانی پتی صاحب",
       "target": "tafseer_11.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_11.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_11.db",
       "size": 25845760,
       "sha256": "87b568e539e63d42689edea111e6d1758a152b537572ebbbf3a534689f18c4a6"
     },
@@ -225,7 +225,7 @@
       "name": "تفسیر در منثور اردو",
       "author": "امام جلال الدین سیوطی",
       "target": "tafseer_14.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_14.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_14.db",
       "size": 23851008,
       "sha256": "e7960907263970c70f963fe355d3dc0cab41eac781e2d6c7cccc5f3c3b5aa1d8"
     },
@@ -236,7 +236,7 @@
       "name": "تفسیر انوار البیان",
       "author": "مولانا عاشق الہی بلند شہری",
       "target": "tafseer_15.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_15.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_15.db",
       "size": 16896000,
       "sha256": "da50a45bf68cab3f0c1e426db3f3f972ab0c29d5a54cc733a79886f1b82be407"
     },
@@ -247,7 +247,7 @@
       "name": "تفسیر حقانی",
       "author": "مولانا عبد الحق حقانی محدث دہلوی",
       "target": "tafseer_16.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_16.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_16.db",
       "size": 10989568,
       "sha256": "56a70b62316720a3dc66a0f5c78ba3aa754b8c2d1523c2aa019730cf93b98932"
     },
@@ -258,7 +258,7 @@
       "name": "تفسیر ابن کثیر اردو",
       "author": "علامہ عماد الدین ابن کثیر رحمہ اللہ تعالی",
       "target": "tafseer_17.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_17.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_17.db",
       "size": 15527936,
       "sha256": "92339822826aeaca680ff3de48dcee103f712099894a86cf7b5043b1cc6610e7"
     },
@@ -269,7 +269,7 @@
       "name": "تفسیر اشرف التفاسیر ",
       "author": "حضرت مولانا مفتی محمد تقی عثمانی صاحب",
       "target": "tafseer_18.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_18.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_18.db",
       "size": 5476352,
       "sha256": "4758a010da3bb77644a8a9b6b0ad7e4cad3b7f79cc547261e3d82dbdcf2c05e8"
     },
@@ -280,7 +280,7 @@
       "name": "تفسیر ابن عباس اردو",
       "author": "پروفیسر محمد سعید احمد عاطف صاحب",
       "target": "tafseer_19.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_19.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_19.db",
       "size": 4509696,
       "sha256": "2093b8695f1276e7301799ac129e39b1aeb33f6f72f43fdc1679e8afe4e07221"
     },
@@ -291,7 +291,7 @@
       "name": "تفسیر جمالین اردو",
       "author": "امام جلال الدین عبدالرحمٰن بن ابی بکر سیوطی رحمہ اللہ تعالی",
       "target": "tafseer_20.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_20.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_20.db",
       "size": 13635584,
       "sha256": "1701406df6619f5e931d97d9e2723291ed5c038c1778f95fb6ee6d6e4bbae12f"
     },
@@ -302,7 +302,7 @@
       "name": "تفسیر مدارک اردو",
       "author": "حضرت مولانا شمس الدین صاحب",
       "target": "tafseer_21.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_21.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_21.db",
       "size": 12341248,
       "sha256": "b02e97b18d970ee919beec25c293f63f958aac188070a581ef1bd210aad926bb"
     },
@@ -313,7 +313,7 @@
       "name": "تفسير قرطبي اردو",
       "author": "جناب پیر کرم شاہ صاحب",
       "target": "tafseer_22.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_22.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_22.db",
       "size": 31657984,
       "sha256": "605bea570f8b12e6291b65c59dec835328f228eabf16af6f22a0eb0fc8ceca8f"
     },
@@ -324,7 +324,7 @@
       "name": "تفسیر احکام القرآن اردو",
       "author": "الإمام الجصاص ۔ أحمد بن على الرازى الجصاص الحنفي",
       "target": "tafseer_23.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_23.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_23.db",
       "size": 11759616,
       "sha256": "679fc6ed47fc09466539f0ea39a17d51469671e6e30260bf0bf5ef966bc080d8"
     },
@@ -335,7 +335,7 @@
       "name": "تفسیر اسرار التنزیل",
       "author": "حضرت مولانا محمد اکرم اعوان صاحب",
       "target": "tafseer_24.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_24.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_24.db",
       "size": 6688768,
       "sha256": "22ec06d3624891e5ab900c9634b278f09e524d2ca49814c7cb216b4732a96fd4"
     },
@@ -346,7 +346,7 @@
       "name": "تفسیر معالم العرفان",
       "author": "حضرت مولانا صوفی عبد الحمید سواتی صاحب",
       "target": "tafseer_25.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_25.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_25.db",
       "size": 29159424,
       "sha256": "ed75bdcf0c3320d6dc36762443ea832a65c5d75066d09dba31cf7d38df3ee477"
     },
@@ -357,7 +357,7 @@
       "name": "تفسیر نکات القرآن",
       "author": "حضرت مولانا عبد الرحمن اشرفی صاحب",
       "target": "tafseer_26.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_26.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_26.db",
       "size": 6078464,
       "sha256": "d8d99feb0b49f5d33501e9eac5e01f2a33d2008b651fc1eaf629f36409ab3b3b"
     },
@@ -368,7 +368,7 @@
       "name": "تفسیر مفردات القرآن",
       "author": "امام راغب اصفہانی ۔ ترجمہ و حاشیہ محمد عبدہ فیرروز پوری صاحب",
       "target": "tafseer_27.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_27.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_27.db",
       "size": 85962752,
       "sha256": "972128f42af45fc3c31860bf90914df50d85b20ddb74191d6a30904bf536917a"
     },
@@ -379,7 +379,7 @@
       "name": "تفسیر فوائد القرآن",
       "author": " عبد القیوم مہاجر مدنی صاحب",
       "target": "tafseer_30.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_30.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_30.db",
       "size": 3170304,
       "sha256": "466d01b587b3e4bda7fbf163102494bed8b9dab6a22cfef26a8b5d747ab4cf32"
     },
@@ -390,7 +390,7 @@
       "name": "تفسیر جواہر القرآن",
       "author": "حضرت مولانا غلام اللہ خان صاحب",
       "target": "tafseer_32.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_32.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_32.db",
       "size": 8478720,
       "sha256": "aa38ef02081f993444462cb15f1514ac1343c84397dc9b6ea257585347f51f84"
     },
@@ -401,7 +401,7 @@
       "name": "تفسیر کشف الرحمن",
       "author": "مولانا سعید احمد دہلوی",
       "target": "tafseer_34.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_34.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_34.db",
       "size": 11104256,
       "sha256": "9b09dee5f1cb4fa600e043135a901edf5a4c1775b26e76fd3db1c87b36958f74"
     },
@@ -412,7 +412,7 @@
       "name": "تفسیر بغوی  (معالم التنزیل)",
       "author": "حسین بن مسعود البغوی الشافعی (ترجمہ  اشرفیہ مجلس تحقیق)",
       "target": "tafseer_35.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_35.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_35.db",
       "size": 12734464,
       "sha256": "2c55d8b80e60d431018c98af4339b070d274e95e52cbea4157e999ea1018d1ee"
     },
@@ -423,7 +423,7 @@
       "name": "تفسیر عثمانی",
       "author": "حضرت مولانا شبیر احمد عثمانی صاحب",
       "target": "tafseer_1.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_1.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_1.db",
       "size": 7041024,
       "sha256": "0d24b8d3d72c6c757980fa986be2b606ca68524a842647d2c645e96973926e42"
     },
@@ -434,7 +434,7 @@
       "name": "تفسیر معارف القرآن",
       "author": "حضرت مولانا مفتی محمد شفیع صاحب",
       "target": "tafseer_5.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_5.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_5.db",
       "size": 19980288,
       "sha256": "269ca831212cea56b730ca23d962f868b5858f946937139f792e6839deafcbef"
     },
@@ -445,7 +445,7 @@
       "name": "تفسير بيان القرآن",
       "author": "حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب",
       "target": "tafseer_6.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_6.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_6.db",
       "size": 1236992,
       "sha256": "7d2a2e8bd34b3440c856462a6d58acde9100a88985aae377e47b5e8f7923a93f"
     },
@@ -456,7 +456,7 @@
       "name": "معارف القرآن (کاندھلوی)",
       "author": "حضرت مولانا محمد ادریس کاندھلوی صاحب",
       "target": "tafseer_10.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_10.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_10.db",
       "size": 16007168,
       "sha256": "88c65158c3fdd7f2ff584cc32f784e6e5268ca7af6597af4864569c5453735cb"
     },
@@ -467,7 +467,7 @@
       "name": "تفسیر ماجدی",
       "author": "مولانا عبد الماجد دریا آبادی صاحب",
       "target": "tafseer_7.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_7.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_7.db",
       "size": 10350592,
       "sha256": "a5ff83f99e67b11dd694f1fb83b925d878a990ee712716587a431c888857796a"
     },
@@ -478,7 +478,7 @@
       "name": " تفسیر آسان ترجمہ قرآن",
       "author": "حضرت مولانا مفتی محمد تقی عثمانی صاحب",
       "target": "tafseer_12.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_12.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_12.db",
       "size": 2936832,
       "sha256": "2b8aee62a34ccb50fa7253ad56fb91ad356c4d3b4530b1ab2671ed3daf7aca1d"
     },
@@ -489,7 +489,7 @@
       "name": "آسان تفسیر قرآن",
       "author": "مولانا خالد سیف اللہ رحمانی صاحب",
       "target": "tafseer_33.db",
-      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran/tafseer/tafseer_33.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_33.db",
       "size": 4718592,
       "sha256": "2004f42234dcd838ee5a3e24a9304d52f2d8609beef8054437f668c20be9b52c"
     }
