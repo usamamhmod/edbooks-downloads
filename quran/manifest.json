@@ -8,8 +8,8 @@
       "starter": true,
       "target": "quran.db",
       "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/quran.db",
-      "size": 9699328,
-      "sha256": "2afc6959660ae0d27ea16e632b8f53fcdf7840a457c539c949f87a63d0c59c10"
+      "size": 14426112,
+      "sha256": "9e17b4685460fe451ff0ab240e43fba1a5ced04f742cc1c7a5cf00e3891c244d"
     },
     {
       "id": "qudratullah-indopak-15-lines",
@@ -502,6 +502,26 @@
       "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/tafseer/tafseer_33.db",
       "size": 4718592,
       "sha256": "2004f42234dcd838ee5a3e24a9304d52f2d8609beef8054437f668c20be9b52c"
+    },
+    {
+      "id": "indopak-script",
+      "kind": "script",
+      "name": "انڈوپاک نستعلیق رسم الخط",
+      "starter": true,
+      "target": "scripts/indopak-nastaleeq.db",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/scripts/indopak-nastaleeq.db",
+      "size": 3510272,
+      "sha256": "87d1684a1a0504efd3f53b9b0cd13042e7e9c18d7cbfeadcd14bf2120849af17"
+    },
+    {
+      "id": "indopak-font",
+      "kind": "font",
+      "name": "انڈوپاک نستعلیق فونٹ",
+      "starter": true,
+      "target": "fonts/indopak-nastaleeq.ttf",
+      "url": "https://huggingface.co/datasets/binamjad/quran-data/resolve/main/fonts/indopak-nastaleeq.ttf",
+      "size": 310912,
+      "sha256": "a6463e24e36651404e9eff52dae26e18e9ef0718eb620636a66a20026a75c563"
     }
   ]
 }
